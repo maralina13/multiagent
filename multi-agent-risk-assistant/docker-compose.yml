@@ -1,0 +1,32 @@
+services:
+  risk-assistant:
+    build: .
+    environment:
+      LLM_MODE: ${LLM_MODE:-llama_cpp}
+      LLM_STRICT: ${LLM_STRICT:-true}
+      LLAMA_CPP_BASE_URL: ${LLAMA_CPP_BASE_URL:-http://host.docker.internal:8080}
+      LLAMA_CPP_MODEL: ${LLAMA_CPP_MODEL:-Qwen3-4B-2507-GGUF}
+      LLAMA_CPP_TIMEOUT: ${LLAMA_CPP_TIMEOUT:-120}
+      LLAMA_CPP_TEMPERATURE: ${LLAMA_CPP_TEMPERATURE:-0.2}
+    volumes:
+      - ./reports:/app/reports
+      - ./logs:/app/logs
+      - ./artifacts:/app/artifacts
+      - ./evals/results:/app/evals/results
+    command: ["python", "-m", "app.main", "--project-file", "examples/student_ai_project.md", "--llm-mode", "llama_cpp", "--strict-llm"]
+
+  risk-assistant-web:
+    build: .
+    profiles: ["web"]
+    ports:
+      - "8000:8000"
+    environment:
+      LLM_MODE: ${LLM_MODE:-llama_cpp}
+      LLM_STRICT: ${LLM_STRICT:-true}
+      LLAMA_CPP_BASE_URL: ${LLAMA_CPP_BASE_URL:-http://host.docker.internal:8080}
+      LLAMA_CPP_MODEL: ${LLAMA_CPP_MODEL:-Qwen3-4B-2507-GGUF}
+    volumes:
+      - ./reports:/app/reports
+      - ./logs:/app/logs
+      - ./artifacts:/app/artifacts
+    command: ["python", "-m", "app.web"]

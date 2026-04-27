@@ -1,0 +1,23 @@
+[
+  {
+    "id": "student_web_app",
+    "description": "Команда из 4 студентов за 3 недели делает веб-приложение для расписания занятий. Есть демо, отчёт и защита.",
+    "expected_categories": ["technical", "schedule", "organizational", "financial", "communication"]
+  },
+  {
+    "id": "local_ai_tool",
+    "description": "Один студент делает локальный AI-инструмент без облачных API. Нужно использовать llama.cpp, Docker и подготовить evals.",
+    "expected_categories": ["technical", "schedule", "organizational", "financial", "communication"]
+  },
+  {
+    "id": "mobile_startup_mvp",
+    "description": "Маленькая команда делает MVP мобильного приложения за месяц. Бюджет ограничен, требования заказчика часто меняются.",
+    "expected_categories": ["technical", "schedule", "organizational", "financial", "communication"]
+  },
+  {
+    "id": "unclear_teacher_requirements",
+    "description": "Студент готовит проект для преподавателя, но требования к архитектуре и отчёту уточняются по ходу работы. Срок короткий, команда маленькая.",
+    "expected_categories": ["technical", "schedule", "organizational", "financial", "communication"]
+  }
+]
+

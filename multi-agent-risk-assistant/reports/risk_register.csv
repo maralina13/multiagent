@@ -1,0 +1,6 @@
+id,category,title,probability,impact,score,priority,affected_area,evidence
+tech-001,technical,Неизвестный стек технологий,high,high,9,high,Система поиска совпадений,Не указаны технологии для разработки
+sched-001,schedule,Сроки слишком короткие,high,high,9,high,Разработка и тестирование,10 недель — минимальный срок для MVP
+org-001,organizational,Роли не распределены,medium,medium,4,medium,Процессы разработки,"Команда из 3 студентов, один слабее в коде"
+fin-001,financial,Отсутствие бюджета,high,high,9,high,Разработка и тестирование,"Бюджет почти отсутствует, нет ресурсов"
+comm-001,communication,Недостаток синхронизации,medium,medium,4,medium,Обмен требованиями,"Требования не проверены, изменения появляются поздно"

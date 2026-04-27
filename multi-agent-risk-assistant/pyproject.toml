@@ -1,0 +1,15 @@
+[project]
+name = "multi-agent-risk-assistant"
+version = "0.1.0"
+description = "Local multi-agent workflow for project risk analysis."
+requires-python = ">=3.12"
+dependencies = [
+  "langgraph>=0.2.60",
+  "requests>=2.32.0",
+  "pytest>=8.0.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
